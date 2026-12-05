@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calvin Mutungi — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="#top">Calvin Mutungi</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Real Estate &bull; Coding &amp; AI</p>
+        <h1>Building practical tools at the intersection of property, data, and web development.</h1>
+        <p class="lead">
+          Undergraduate Real Estate student at Kenyatta University with hands-on experience in
+          Python, JavaScript, web apps, and AI-assisted workflows.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">Explore Work</a>
+          <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Focus</h3>
+            <p>
+              Combining real estate fundamentals and market analysis with clean web interfaces,
+              automation scripts, and structured data workflows.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Toolkit</h3>
+            <ul class="pill-list">
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript &amp; React</li>
+              <li>Python &amp; Node.js</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selected Work</h2>
+          <div class="filter-bar" role="group" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="web" type="button">Web</button>
+            <button class="filter-btn" data-filter="tools" type="button">Tools &amp; AI</button>
+          </div>
+        </div>
+
+        <div class="grid-3" id="project-grid">
+          <article class="card project-card" data-category="web">
+            <span class="tag">Web</span>
+            <h3>CommunityHub</h3>
+            <p>Collaborative full-stack community platform built with React, Vite, and Express.</p>
+          </article>
+          <article class="card project-card" data-category="web">
+            <span class="tag">Web</span>
+            <h3>Responsive Portfolio</h3>
+            <p>Mobile-first portfolio layout structured with semantic HTML, CSS grid, and Git Pages.</p>
+          </article>
+          <article class="card project-card" data-category="tools">
+            <span class="tag">Tools &amp; AI</span>
+            <h3>Automation &amp; Data Scripts</h3>
+            <p>Practical Python and Node utilities for file workflows, API testing, and data tasks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="lead">
+          Find more repositories and updates on
+          <a href="https://github.com/CalvinMutungi" target="_blank" rel="noopener noreferrer">GitHub (@CalvinMutungi)</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>&copy; <span id="year">2026</span> Calvin Mutungi</span>
+      <a href="https://github.com/CalvinMutungi/iyf-s12-week-03-CalvinMutungi" target="_blank" rel="noopener noreferrer">Repository</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
